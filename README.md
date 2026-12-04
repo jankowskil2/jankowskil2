@@ -1,8 +1,8 @@
 ## Hello!
 I'm Landon and this is my GitHub account used for University Work
 
-Proud University of South Carolina Student 2026 - Present<br>
-Former Winthrop University Student 2024 - 2026
+**Proud University of South Carolina Student** *(2026 - Present)*<br>
+**Former Winthrop University Student** *(2024 - 2026)*
 <!--
 **jankowskil2/jankowskil2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
