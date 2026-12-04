@@ -1,6 +1,7 @@
 ## Hello!
-I'm Landon and this is my GitHub account used for University Work
+I'm Landon and this is my GitHub account used for University Work, here you'll find coursework, labs, and university projects.
 
+### Education
 **Proud University of South Carolina Student** *(2026 - Present)*<br>
 **Former Winthrop University Student** *(2024 - 2026)*
 <!--
